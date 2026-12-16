@@ -202,7 +202,7 @@ jobs:
         with:
           name: unsigned-app-tar
           path: unsigned-app.tar.gz
-          retention-days: 1
+          retention-days: 3
 
   # ===========================================================================
   # Job 3: Sign & Notarize — Sign with Developer ID, create DMG, notarize,
