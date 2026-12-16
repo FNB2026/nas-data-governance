@@ -202,7 +202,7 @@ jobs:
         with:
           name: unsigned-app-tar
           path: unsigned-app.tar.gz
-          retention-days: 7
+          retention-days: 1
 
   # ===========================================================================
   # Job 3: Sign & Notarize — Sign with Developer ID, create DMG, notarize,
@@ -426,7 +426,7 @@ jobs:
           path: |
             dist/*.dmg
             dist/*.dmg.sha256
-          retention-days: 30
+          retention-days: 3
 
   # ===========================================================================
   # Job 4: Draft Release — Create GitHub Release with artifacts + SBOM.

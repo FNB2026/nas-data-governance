@@ -44,4 +44,4 @@ jobs:
           name: public-link-audit
           path: ${{ runner.temp }}/ndg-public-link-audit.json
           if-no-files-found: error
-          retention-days: 30
+          retention-days: 3

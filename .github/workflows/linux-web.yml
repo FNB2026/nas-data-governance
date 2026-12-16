@@ -74,6 +74,7 @@ jobs:
           name: private-managed-object-proof-${{ matrix.architecture }}
           path: /tmp/ndg-managed-reader-evidence/
           if-no-files-found: error
+          retention-days: 3
       - run: |
           CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build -trimpath -o /tmp/ndg-server-amd64 ./cmd/ndg-server
           CGO_ENABLED=0 GOOS=linux GOARCH=arm64 go build -trimpath -o /tmp/ndg-server-arm64 ./cmd/ndg-server
