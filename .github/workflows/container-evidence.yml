@@ -62,7 +62,7 @@
             "name": "experimental-unsigned-oci-${{ github.sha }}-${{ matrix.architecture }}",
             "path": "${{ runner.temp }}/ndg-container-evidence/public/",
             "if-no-files-found": "error",
-            "retention-days": 7,
+            "retention-days": 3,
             "include-hidden-files": false
           }
         }

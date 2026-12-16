@@ -1,6 +1,6 @@
 module github.com/FNB2026/nas-data-governance
 
-go 1.26.11
+go 1.26.12
 
 require (
 	github.com/dslipak/pdf v0.0.2

@@ -120,7 +120,7 @@ jobs:
         with:
           name: ndg-cgi-candidate-${{ matrix.architecture }}
           path: /tmp/ndg-cgi-candidate/
-          retention-days: 30
+          retention-days: 3
   frozen-systemd-proof:
     # One-time frozen-candidate evidence, not a permanent dependency on an
     # expiring Actions artifact. Future skips mean NOT_RUN for this proof.
@@ -169,4 +169,4 @@ jobs:
           path: |
             /tmp/ndg-systemd-proof.json
             /tmp/ndg-systemd-evidence/
-          retention-days: 30
+          retention-days: 3

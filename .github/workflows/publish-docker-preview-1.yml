@@ -38,7 +38,7 @@ jobs:
           name: private-promotion-receipt
           path: ${{ runner.temp }}/ndg-publication-promote-private.json
           if-no-files-found: error
-          retention-days: 30
+          retention-days: 3
   public-pull:
     if: inputs.operation == 'verify-public' && github.actor == 'FNB2026' && github.ref == 'refs/heads/main'
     strategy:
@@ -64,4 +64,4 @@ jobs:
           name: anonymous-pull-${{ matrix.architecture }}
           path: ${{ runner.temp }}/ndg-publication-verify-public-${{ matrix.architecture }}.json
           if-no-files-found: error
-          retention-days: 30
+          retention-days: 3
